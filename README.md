@@ -1,5 +1,9 @@
 # LUNA AI Bridge
 
+Dale forma a tu mezcla con IA. Ajusta faders, inserta plugins y exporta WAV sin tomar control de Windows.
+
+![Logo de LUNA AI Bridge](lunar-relief-on.png)
+
 **Español**  
 Dale forma a tu mezcla con IA. Ajusta faders, inserta plugins y exporta audio en segundo plano. El puente conecta directamente con LUNA, sin tomar control de Windows y con menos recursos al evitar capturas y clics.
 
@@ -16,3 +20,4 @@ Convierte a tu asistente en un colaborador de producción, mezcla y masterizaci�
 
 
 [Descargar LUNA AI Bridge](https://github.com/ryasixx/luna-ai-bridge/releases/latest) · [Código fuente e instrucciones](Luna-AI-Bridge-0.1.2-source.zip)
+
